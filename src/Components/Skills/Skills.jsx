@@ -13,10 +13,12 @@ import {
   SiRedis,
   SiDocker,
   SiRabbitmq,
+  SiGin,
 } from "react-icons/si";
 import { FaGolang } from "react-icons/fa6";
 import { FiFigma } from "react-icons/fi";
 import { BiLogoTypescript, BiLogoPostgresql } from "react-icons/bi";
+import { FaHandshake, FaChartLine, FaBullhorn } from "react-icons/fa";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { DiGoogleCloudPlatform } from "react-icons/di";
 import { GrDeploy } from "react-icons/gr";
@@ -28,6 +30,33 @@ const Skills = () => {
       <h3 className="self-center text-2xl font-bold">MY SKILLS</h3>
       <div className="flex flex-col justify-start items-start">
         <div className="flex flex-col gap-8">
+          {/* Business */}
+          <div>
+            <h3 className="text-2xl font-bold mb-2">Business & Operations</h3>
+            <div className="flex flex-wrap gap-4 items-center">
+              <div className="flex flex-col items-center gap-1">
+                <FaChartLine className="w-9 h-9" />
+                <span>Business Development</span>
+              </div>
+              <div className="flex flex-col items-center gap-1">
+                <FaHandshake className="w-10 h-10" />
+                <span>Sales & CRM</span>
+              </div>
+              <div className="flex flex-col items-center gap-1">
+                <FaBullhorn className="w-9 h-9" />
+                <span>Lead Generation</span>
+              </div>
+            </div>
+            <p className="mt-2 max-w-xl">
+              Business Operations, Client Acquisition, Market Research,
+              Negotiation, Business Strategy, Digital Business Solutions.
+            </p>
+            <p className="mt-1 max-w-xl">
+              <strong>Soft skills:</strong> Communication, Leadership,
+              Adaptability, Problem Solving, On-site & Remote Collaboration.
+            </p>
+          </div>
+
           {/* Languages */}
           <div>
             <h3 className="text-2xl font-bold mb-2">Languages</h3>
@@ -85,6 +114,10 @@ const Skills = () => {
               <div className="flex flex-col items-center gap-1">
                 <FaNodeJs className="w-10 h-10" />
                 <span>Node.js</span>
+              </div>
+              <div className="flex flex-col items-center gap-1">
+                <SiGin className="w-10 h-10" />
+                <span>Gin</span>
               </div>
               <div className="flex flex-col items-center gap-1">
                 <SiExpress className="w-10 h-10" />
