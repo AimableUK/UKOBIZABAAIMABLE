@@ -1,5 +1,4 @@
 import { AiFillFilePdf } from "react-icons/ai";
-import UkobizabaAimableCV1 from "../../assets/UkobizabaAimableCVImage1.png";
 import { useState } from "react";
 
 const Resume = () => {
@@ -36,7 +35,11 @@ const Resume = () => {
         </span>
       )}
 
-      <img src={UkobizabaAimableCV1} width="100%" height="600px" />
+      <iframe
+        src="/UkobizabaAimableCV.pdf"
+        title="Aimable Ukobizaba resume"
+        className="h-[80vh] min-h-[600px] w-full border-0"
+      />
     </div>
   );
 };
