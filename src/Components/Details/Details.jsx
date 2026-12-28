@@ -37,7 +37,7 @@ const Menu = () => {
             className="absolute -mt-14 w-20 border-4 border-primaryBorder rounded-lg bg-white"
           />
           <h3 className="font-bold text-2xl mt-10">UKOBIZABA Aimable</h3>
-          <h5 className="role border border-primaryBorder rounded-sm bg-primaryBody p-1 font-semibold">
+          <h5 className="role text-center border border-primaryBorder rounded-sm bg-primaryBody p-1 font-semibold">
             Business Development & Software Engineering
           </h5>
         </div>
