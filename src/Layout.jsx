@@ -17,61 +17,56 @@ const Layout = () => {
   const outletRef = useRef(null);
 
   useEffect(() => {
-    if (outletRef.current) {
-      outletRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    const section = outletRef.current;
+    if (!section) return;
+    // lg+: only the content panel scrolls, so reset it; smaller: bring it into view
+    if (window.matchMedia("(min-width: 1024px)").matches) {
+      section.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      section.scrollIntoView({ behavior: "smooth", block: "start" });
     }
-  });
+  }, [location.pathname]);
 
   return (
-    <div>
+    <div className="lg:h-screen lg:overflow-hidden">
       <PageTitleUpdater />
       <Analytics />
-      {/* Small Devices (Mobile) */}
-      <div className="flex flex-col gap-10 justify-between items-center md:items-start mt-10 mb-20 md:m-20 ml-5 lg:ml-12 mr-5  lg:mr-12 md:hidden">
-        <Details />
+      {/*
+        Mobile: stacked, page scrolls, nav fixed at the bottom.
+        Tablet (md): profile card sticks on the left, content on the right, nav fixed at the bottom.
+        Desktop (lg+): profile | content | nav, side panels stay fixed and only the content scrolls.
+      */}
+      <div
+        className="flex flex-col items-center gap-10 mt-10 mb-24 mx-5
+        md:grid md:grid-cols-[auto_minmax(0,1fr)] md:items-start md:gap-x-6 md:gap-y-0 md:mt-20 md:mx-6
+        lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:items-stretch lg:gap-x-8 lg:h-full lg:my-0 lg:mx-0 lg:px-10 lg:py-8"
+      >
+        {/* Profile card */}
+        <div className="md:sticky md:top-20 md:self-start lg:static lg:self-auto lg:h-full lg:flex lg:overflow-y-auto scrollbar-hide">
+          <div className="lg:m-auto">
+            <Details />
+          </div>
+        </div>
+
+        {/* Page content */}
         <section
           ref={outletRef}
-          className={`mystyle w-fit flex flex-col items-center md:w-2/4 mx-auto p-2 text-gray-800 border-primaryBorder bg-primaryCard border-2 rounded-md bg-white
-          ${isNoScroll ? "overflow-hidden overflow-y-auto max-h-[75vh] scrollbar-hide" : ""}`}
+          className={`mystyle w-full min-w-0 flex flex-col items-center p-2 md:p-6 text-gray-800 border-primaryBorder bg-primaryCard border-2 rounded-md bg-white
+          lg:h-full lg:overflow-y-auto lg:overflow-x-hidden lg:max-h-none scrollbar-hide
+          ${isNoScroll ? "overflow-hidden overflow-y-auto max-h-[75vh] md:max-h-none md:overflow-visible" : ""}`}
         >
           <div className="mb-1 self-end">
             <DarkMode />
           </div>
           <Outlet />
         </section>
-        <Menu /> {/* Menu stays at the bottom */}
-      </div>
 
-      {/* Medium Devices (Tablets) */}
-      <div className="hidden md:flex flex-col gap-10 justify-between m-20 ml-12 mr-12 lg:hidden">
-        <div className="flex flex-row gap-10 justify-between">
-          <Details />
-          <section
-            className={`mystyle min-w-48 flex flex-col items-center w-2/4 mx-auto p-6 text-gray-800 border-primaryBorder bg-primaryCard border-2 rounded-md bg-white
-            ${isNoScroll ? "overflow-hidden overflow-y-auto max-h-[75vh] scrollbar-hide" : ""}`}
-          >
-            <div className="mb-1 self-end">
-              <DarkMode />
-            </div>
-            <Outlet />
-          </section>
+        {/* Navigation (fixed bottom bar below lg) */}
+        <div className="md:col-span-2 md:h-0 lg:col-span-1 lg:h-full lg:flex lg:overflow-y-auto scrollbar-hide">
+          <div className="lg:m-auto">
+            <Menu />
+          </div>
         </div>
-        <Menu /> {/* Menu moves to the bottom */}
-      </div>
-
-      {/* Large Devices (Desktops) */}
-      <div className="hidden lg:flex flex-row gap-10 justify-between m-20 ml-12 mr-12">
-        <Details />
-        <section
-          className={`mystyle min-w-48 flex flex-col items-center w-2/4 mx-auto p-6 text-gray-800 border-primaryBorder bg-primaryCard border-2 rounded-md bg-white
-          ${isNoScroll ? "overflow-hidden overflow-y-auto max-h-[75vh] scrollbar-hide" : ""}`}
-        >
-          <div className="mb-1 self-end">
-            <DarkMode />
-          </div>
-          <Outlet />
-        </section>
-        <Menu />
       </div>
     </div>
   );

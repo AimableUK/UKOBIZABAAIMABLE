@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 
 const Home = () => {
   return (
-    <div className="menustyle flex h-fit flex-row md:flex-col self-center justify-center items-center border-t-2 lg:border-2 lg:p-3 rounded-md border-primaryBorder bg-white fixed bottom-0 w-full lg:w-auto md:bottom-0 lg:static">
+    <div className="menustyle flex h-fit flex-row md:flex-col self-center justify-center items-center border-t-2 lg:border-2 lg:p-3 rounded-md border-primaryBorder bg-white fixed bottom-0 left-0 w-full lg:w-auto md:bottom-0 lg:static">
       <ul className="lis flex flex-row gap-2 justify-center md:justify-center lg:justify-start mt-2 w-full lg:flex-col">
         <li className="flex flex-col justify-center items-center place-items-center bg-primaryBody mb-3 rounded pt-2 cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
           <NavLink className="flex flex-col items-center" to={"/about"}>

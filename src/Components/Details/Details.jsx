@@ -30,7 +30,7 @@ const Menu = () => {
 
   return (
     <div className="flex justify-center items-center max-w-96">
-      <div className="details relative flex flex-col items-center justify-center bg-primaryCard border-t-2 md:border-2 border-primaryBorder rounded-md p-7 bg-white max-h-fit">
+      <div className="details relative flex flex-col items-center justify-center bg-primaryCard border-t-2 md:border-2 border-primaryBorder rounded-md p-4 md:w-72 lg:w-auto lg:p-7 bg-white max-h-fit">
         <div className="mb-1 flex flex-col items-center relative">
           <img
             src={AimableImg}
@@ -61,7 +61,7 @@ const Menu = () => {
               <a href={option.action}>
                 <div className="flex flex-row items-center whitespace-nowrap">
                   <p className="bg-gray-300 p-2 rounded w-fit">{option.icon}</p>
-                  <p className="ml-3">{option.detail}</p>
+                  <p className="ml-3 text-sm lg:text-base">{option.detail}</p>
                 </div>
               </a>
               <hr className="border mt-1" />
