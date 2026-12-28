@@ -26,7 +26,7 @@ const About = () => {
             <h4 className="text-lg font-semibold">
               Product & Business Development Lead
             </h4>
-            <p className="text-sm opacity-80">Malos Tech Ltd | 2026 – Present</p>
+            <p className="text-sm opacity-80">Malos Tech Ltd | 2026 - Present</p>
             <ul className="list-disc pl-5 mt-1">
               <li>Coordinate digital product development.</li>
               <li>Carry out customer outreach and product demonstrations.</li>
@@ -37,7 +37,7 @@ const About = () => {
           <div>
             <h4 className="text-lg font-semibold">Backend Engineer Intern</h4>
             <p className="text-sm opacity-80">
-              A2SV (Africa to Silicon Valley) | July 2026 – Present
+              A2SV (Africa to Silicon Valley) | July 2026 - Present
             </p>
             <ul className="list-disc pl-5 mt-1">
               <li>Build and maintain REST APIs using Go (Gin), Node.js and Django.</li>
@@ -66,10 +66,10 @@ const About = () => {
           <h3 className="text-2xl font-bold">Education</h3>
           <div>
             <h4 className="text-lg font-semibold">
-              Bachelor of Information Technology – Software Engineering
+              Bachelor of Information Technology - Software Engineering
             </h4>
             <p className="text-sm opacity-80">
-              Adventist University of Central Africa, Kigali | 2025 – Present
+              Adventist University of Central Africa, Kigali | 2025 - Present
             </p>
           </div>
         </div>
