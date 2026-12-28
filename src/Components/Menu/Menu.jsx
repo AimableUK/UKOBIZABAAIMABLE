@@ -4,8 +4,8 @@ const Home = () => {
   return (
     <div className="menustyle flex h-fit flex-row md:flex-col self-center justify-center items-center border-t-2 lg:border-2 lg:p-3 rounded-md border-primaryBorder bg-white fixed bottom-0 left-0 w-full lg:w-auto md:bottom-0 lg:static">
       <ul className="lis flex flex-row gap-2 justify-center md:justify-center lg:justify-start mt-2 w-full lg:flex-col">
-        <li className="flex flex-col justify-center items-center place-items-center bg-primaryBody mb-3 rounded pt-2 cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
-          <NavLink className="flex flex-col items-center" to={"/about"}>
+        <li className="flex flex-1 min-w-0 lg:flex-none lg:w-full h-16 flex-col justify-center items-center bg-primaryBody mb-3 rounded cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
+          <NavLink className="flex flex-col items-center justify-center w-full h-full" to={"/about"}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -18,12 +18,12 @@ const Home = () => {
                 clipRule="evenodd"
               />
             </svg>
-            <p className="font-semibold pl-1 pr-1">About</p>
+            <p className="font-semibold text-xs sm:text-base px-1">About</p>
           </NavLink>
         </li>
 
-        <li className="flex flex-col justify-center items-center place-items-center bg-primaryBody mb-3 rounded pt-2 cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
-          <NavLink className="flex flex-col items-center" to={"/projects"}>
+        <li className="flex flex-1 min-w-0 lg:flex-none lg:w-full h-16 flex-col justify-center items-center bg-primaryBody mb-3 rounded cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
+          <NavLink className="flex flex-col items-center justify-center w-full h-full" to={"/projects"}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -36,12 +36,12 @@ const Home = () => {
                 clipRule="evenodd"
               />
             </svg>
-            <p className="font-semibold pl-1 pr-1">Projects</p>
+            <p className="font-semibold text-xs sm:text-base px-1">Projects</p>
           </NavLink>
         </li>
 
-        <li className="flex flex-col justify-center items-center place-items-center bg-primaryBody mb-3 rounded pt-2 cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
-          <NavLink className="flex flex-col items-center" to={"/skills"}>
+        <li className="flex flex-1 min-w-0 lg:flex-none lg:w-full h-16 flex-col justify-center items-center bg-primaryBody mb-3 rounded cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
+          <NavLink className="flex flex-col items-center justify-center w-full h-full" to={"/skills"}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -50,16 +50,16 @@ const Home = () => {
             >
               <path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c.966 0 1.89.166 2.75.47a.75.75 0 0 0 1-.708V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z" />
             </svg>
-            <p className="font-semibold pl-1 pr-1">Skills</p>
+            <p className="font-semibold text-xs sm:text-base px-1">Skills</p>
           </NavLink>
         </li>
 
-        <li className="flex flex-col justify-center items-center place-items-center bg-primaryBody mb-3 rounded pt-2 cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
-          <NavLink className="flex flex-col items-center" to={"/certificates"}>
+        <li className="flex flex-1 min-w-0 lg:flex-none lg:w-full h-16 flex-col justify-center items-center bg-primaryBody mb-3 rounded cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
+          <NavLink className="flex flex-col items-center justify-center w-full h-full" to={"/certificates"}>
             <svg
               viewBox="0 0 24 24"
               fill="currentColor"
-              className="size-8"
+              className="size-7"
               xmlns="http://www.w3.org/2000/svg"
             >
               <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
@@ -76,12 +76,12 @@ const Home = () => {
                 ></path>
               </g>
             </svg>
-            <p className="font-semibold pl-1 pr-1">Certificates</p>
+            <p className="font-semibold text-xs sm:text-base px-1">Certificates</p>
           </NavLink>
         </li>
 
-        <li className="flex flex-col justify-center items-center place-items-center bg-primaryBody mb-3 rounded pt-2 cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
-          <NavLink className="flex flex-col items-center" to={"/contact"}>
+        <li className="flex flex-1 min-w-0 lg:flex-none lg:w-full h-16 flex-col justify-center items-center bg-primaryBody mb-3 rounded cursor-pointer hover:bg-primaryBorder hover:text-white transition duration-300 ease-out">
+          <NavLink className="flex flex-col items-center justify-center w-full h-full" to={"/contact"}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -94,7 +94,7 @@ const Home = () => {
                 clipRule="evenodd"
               />
             </svg>
-            <p className="font-semibold pl-1 pr-1">Contact</p>
+            <p className="font-semibold text-xs sm:text-base px-1">Contact</p>
           </NavLink>
         </li>
       </ul>
