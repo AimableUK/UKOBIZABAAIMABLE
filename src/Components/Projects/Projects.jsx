@@ -1,3 +1,4 @@
+import { FiArrowUpRight, FiGithub } from "react-icons/fi";
 import malosHaven from "../../assets/malosHaven.png";
 import brainpage from "../../assets/brainpage.png";
 import classlink from "../../assets/classlink.png";
@@ -17,257 +18,72 @@ import yanibi from "../../assets/yanibi.png";
 import mboni from "../../assets/mboni.png";
 import ihema from "../../assets/ihema.png";
 
+const projects = [
+  { name: "Ihema", desc: "Track Money owed to you", url: "https://www.ihema.app", img: ihema },
+  { name: "Recital", desc: "Personal Reading & Speech Studio", url: "https://recital-app.vercel.app", img: recital },
+  { name: "Mboni", desc: "Rwanda Analytical Workspace", url: "https://mboni-app.vercel.app", img: mboni },
+  { name: "Inzu Connect", desc: "Property Management System", url: "https://inzuconnect.com", img: inzuconnect },
+  { name: "Simba Supermarket", desc: "Supermarket website reimagined", url: "https://simba-rwanda.vercel.app", img: simba },
+  { name: "Yanibi", desc: "An Artist Website", url: "https://yanibi.vercel.app", img: yanibi },
+  { name: "MONET", desc: "AI Website Builder", url: "https://monet-app.vercel.app", img: monet },
+  { name: "ParkAfrica", desc: "Smart Parking Management System", url: "https://park-africa.vercel.app", img: parkAfrica },
+  { name: "BIJA", desc: "Digital Agency", url: "https://bija-group.vercel.app", img: bija },
+  { name: "Malos Technologies", desc: "Engineering Digital Future", url: "https://malos-technologies.vercel.app", img: malos },
+  { name: "Malos Haven", desc: "Property Management System", url: "https://malos-haven.vercel.app/", img: malosHaven },
+  { name: "Brain Page", desc: "Library Management System", url: "https://brain-page.vercel.app/", img: brainpage },
+  { name: "Class Link", desc: "School Management System", url: "https://github.com/AimableUK/Class-Link", img: classlink, docs: true },
+  { name: "Togetha", desc: "A real-time space where teams sketch, plan, and share ideas", url: "https://togetha-app.vercel.app/", img: togetha },
+  { name: "Velora", desc: "Online E-commerce Store with PayPal Integration", url: "https://github.com/AimableUK/Velora", img: velora, docs: true, faded: true },
+  { name: "Nivra", desc: "Super intuitive modern weather forecast", url: "https://nivra.vercel.app/", img: nivra },
+  { name: "Malos Flix", desc: "A movie streaming website", url: "https://malos-flix.vercel.app/", img: malosFlix },
+  { name: "Tasty Mundo", desc: "AI Powered Recipes", url: "https://tasty-mundo-ai.vercel.app/", img: tastyMundo },
+];
+
 const Projects = () => {
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 w-full">
-      {/* Ihema */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://www.ihema.app" target="_blank">
-          <img
-            src={ihema}
-            alt="Ihema Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">
-            Ihema - Track Money owed to you
-          </p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
+    <div className="w-full flex flex-col gap-5">
+      <div className="flex flex-col gap-2">
+        <h2 className="text-3xl font-serif font-semibold">Projects</h2>
+        <span className="w-16 h-[4px] bg-primaryText rounded"></span>
+        <span className="w-8 h-[4px] bg-primaryBorder rounded"></span>
       </div>
 
-      {/* Recital */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://recital-app.vercel.app" target="_blank">
-          <img
-            src={recital}
-            alt="Recital Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">
-            Recital - Personal Reading & Speech Studio
-          </p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* Mboni */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://mboni-app.vercel.app" target="_blank">
-          <img
-            src={mboni}
-            alt="Mboni Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Mboni - Rwanda Analytical Workspace</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* Inzu Connect */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://inzuconnect.com" target="_blank">
-          <img
-            src={inzuconnect}
-            alt="Inzu Connect Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Inzu Connect - Property Management System</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* Simba Rwanda */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://simba-rwanda.vercel.app" target="_blank">
-          <img
-            src={simba}
-            alt="Simba supermarket Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Simba Supermarket Website reimagined</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* Yanibi */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://yanibi.vercel.app" target="_blank">
-          <img
-            src={yanibi}
-            alt="Yanibi Artist Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Yanibi - An Artist Website</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* MONET */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://monet-app.vercel.app" target="_blank">
-          <img
-            src={monet}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">MONET - AI Website Builder</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* parkAfrica */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://park-africa.vercel.app" target="_blank">
-          <img
-            src={parkAfrica}
-            alt="parkAfrica Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">
-            ParkAfrica - Smart Parking Management System
-          </p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* BIJA */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://bija-group.vercel.app" target="_blank">
-          <img
-            src={bija}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">BIJA - Digital Agency</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* MALOS Technologies */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://malos-technologies.vercel.app" target="_blank">
-          <img
-            src={malos}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">
-            Malos Technologies - Engineering Digital Future
-          </p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* malos haven */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://malos-haven.vercel.app/" target="_blank">
-          <img
-            src={malosHaven}
-            alt="malosFLix Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Malos Haven - Property Management System</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* brain page */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://brain-page.vercel.app/" target="_blank">
-          <img
-            src={brainpage}
-            alt="malosFLix Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">BRAIN PAGE - Library Management System</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* class link */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://github.com/AimableUK/Class-Link" target="_blank">
-          <img
-            src={classlink}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Class Link - School Management System</p>
-          <p className="font-semibold">Visit Docs</p>
-        </a>
-      </div>
-
-      {/* togetha */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://togetha-app.vercel.app/" target="_blank">
-          <img
-            src={togetha}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">
-            Togetha - A Real time space where teams sketch, plan, and share
-            ideas
-          </p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* velora */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://github.com/AimableUK/Velora" target="_blank">
-          <img
-            src={velora}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black opacity-10"
-          />
-
-          <p className="font-bold">
-            Velora - Online E-commerce Store with Paypal Integration
-          </p>
-          <p className="font-semibold">Visit Docs</p>
-        </a>
-      </div>
-
-      {/* nivra */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://nivra.vercel.app/" target="_blank">
-          <img
-            src={nivra}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">
-            Nivra - Super Intuitive modern Weather forecast
-          </p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* malos flix */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://malos-flix.vercel.app/" target="_blank">
-          <img
-            src={malosFlix}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Malos Flix - A movie Streaming Website</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
-      </div>
-
-      {/* tasty mundo */}
-      <div className="cursor-pointer w-full flex flex-col items-start border-2 border-primaryBorder p-3 rounded-md shadow-lg transition-transform duration-300 hover:translate-y-2">
-        <a href="https://tasty-mundo-ai.vercel.app/" target="_blank">
-          <img
-            src={tastyMundo}
-            alt="malosHaven Project"
-            className="w-full h-auto object-cover border-2 rounded-md border-black"
-          />
-          <p className="font-bold">Tasty Mundo - AI Powered Recipes</p>
-          <p className="font-semibold">Visit Web</p>
-        </a>
+      <div className="grid grid-cols-1 min-[560px]:grid-cols-2 xl:grid-cols-3 gap-4 w-full">
+        {projects.map((p) => (
+          <a
+            key={p.name}
+            href={p.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group detail-box flex flex-col overflow-hidden rounded-xl border border-primaryBorder/40 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-primaryBorder transition-all duration-300"
+          >
+            <div className="overflow-hidden aspect-[16/10] bg-black/5">
+              <img
+                src={p.img}
+                alt={`${p.name} project`}
+                loading="lazy"
+                className={`w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500 ${
+                  p.faded ? "opacity-10" : ""
+                }`}
+              />
+            </div>
+            <div className="flex flex-col gap-1 p-4 flex-1">
+              <h3 className="font-bold text-base leading-tight">{p.name}</h3>
+              <p className="text-sm opacity-75 leading-snug flex-1">{p.desc}</p>
+              <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primaryBorder group-hover:gap-2">
+                {p.docs ? (
+                  <>
+                    <FiGithub /> View on GitHub
+                  </>
+                ) : (
+                  <>
+                    Visit site <FiArrowUpRight />
+                  </>
+                )}
+              </span>
+            </div>
+          </a>
+        ))}
       </div>
     </div>
   );

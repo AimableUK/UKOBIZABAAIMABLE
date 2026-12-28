@@ -45,103 +45,108 @@ const Contact = () => {
     }
   }, [submitStatus]);
 
+  const inputClass =
+    "w-full rounded-lg border border-primaryBorder/50 bg-white px-4 py-2.5 outline-none text-primaryText font-medium placeholder:font-normal placeholder:text-gray-400 focus:border-primaryBorder focus:ring-2 focus:ring-primaryBorder/30 transition";
+
   return (
-    <div className="flex flex-col items-center justify-center">
-      <h3 className="font-bold text-2xl">Contact Us</h3>
-      <div className="flex flex-col justify-start items-start mt-3">
-        <Formik
-          initialValues={{ name: "", email: "", message: "" }}
-          validationSchema={SubmitSchema}
-          onSubmit={handleSubmit}
-        >
-          {({ isSubmitting }) => (
-            <Form>
-              <div className="flex flex-col w-full max-w-[500px] min-w-[300px] md:min-w-[300px]">
-                <label htmlFor="name" className="font-semibold">
-                  Name:
-                </label>
-                <Field
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Enter your name"
-                  className="w-full border-2 border-primaryBorder rounded p-1 outline-none text-primaryText font-semibold placeholder:font-normal"
-                />
-                <ErrorMessage
-                  id="name"
-                  name="name"
-                  component="div"
-                  className="text-red-500 text-sm mt-1"
-                />
-              </div>
-
-              <div className="flex flex-col w-full max-w-[500px] mt-3">
-                <label htmlFor="email" className="font-semibold">
-                  Email:
-                </label>
-                <Field
-                  type="text"
-                  id="email"
-                  name="email"
-                  placeholder="Enter your email"
-                  className="w-full border-2 border-primaryBorder rounded p-1 outline-none text-primaryText font-semibold placeholder:font-normal"
-                />
-                <ErrorMessage
-                  id="email"
-                  name="email"
-                  component="div"
-                  className="text-red-500 text-sm mt-1"
-                />
-              </div>
-
-              <div className="flex flex-col w-full max-w-[500px] mt-3">
-                <label htmlFor="message" className="font-semibold">
-                  Message:
-                </label>
-                <Field
-                  as="textarea"
-                  id="message"
-                  name="message"
-                  placeholder="Enter your message"
-                  className="w-full border-2 border-primaryBorder rounded p-1 outline-none text-primaryText font-semibold placeholder:font-normal"
-                />
-                <ErrorMessage
-                  id="message"
-                  name="message"
-                  component="div"
-                  className="text-red-500 text-sm mt-1"
-                />
-              </div>
-
-              <button
-                type="submit"
-                className="font-bold text-primaryText bg-primaryBg border-2 border-primaryBorder rounded p-1 pl-5 pr-5 mt-4 hover:text-white hover:bg-primaryBorder transition duration-200 ease-out"
-              >
-                {isSubmitting ? (
-                  <l-pinwheel
-                    size="20"
-                    stroke="3.5"
-                    speed="0.9"
-                    color="white"
-                  />
-                ) : (
-                  "SUBMIT"
-                )}
-              </button>
-              {showMessage && submitStatus === "success" && (
-                <p className="text-green-500 text-sm mt-2">
-                  Message sent successfully!
-                </p>
-              )}
-              {showMessage && submitStatus === "error" && (
-                <p className="text-red-500 text-sm mt-2">
-                  Failed to send message. Please try again.
-                </p>
-              )}
-            </Form>
-          )}
-        </Formik>
+    <div className="w-full max-w-xl mx-auto flex flex-col gap-6 py-2">
+      <div className="flex flex-col gap-2">
+        <h2 className="text-3xl font-serif font-semibold">Get in touch</h2>
+        <span className="w-16 h-[4px] bg-primaryText rounded"></span>
+        <span className="w-8 h-[4px] bg-primaryBorder rounded"></span>
+        <p className="mt-2 opacity-75">
+          Have a project, a role or an idea in mind? Send a message and I'll
+          get back to you as soon as I can.
+        </p>
       </div>
+
+      <Formik
+        initialValues={{ name: "", email: "", message: "" }}
+        validationSchema={SubmitSchema}
+        onSubmit={handleSubmit}
+      >
+        {({ isSubmitting }) => (
+          <Form className="detail-box flex flex-col gap-4 rounded-xl border border-primaryBorder/40 p-5 sm:p-6 shadow-sm">
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor="name" className="text-sm font-semibold">
+                Name
+              </label>
+              <Field
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your full name"
+                className={inputClass}
+              />
+              <ErrorMessage
+                name="name"
+                component="div"
+                className="text-red-500 text-sm"
+              />
+            </div>
+
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor="email" className="text-sm font-semibold">
+                Email
+              </label>
+              <Field
+                type="text"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                className={inputClass}
+              />
+              <ErrorMessage
+                name="email"
+                component="div"
+                className="text-red-500 text-sm"
+              />
+            </div>
+
+            <div className="flex flex-col gap-1.5">
+              <label htmlFor="message" className="text-sm font-semibold">
+                Message
+              </label>
+              <Field
+                as="textarea"
+                id="message"
+                name="message"
+                rows={6}
+                placeholder="Tell me about your project or opportunity..."
+                className={`${inputClass} resize-y`}
+              />
+              <ErrorMessage
+                name="message"
+                component="div"
+                className="text-red-500 text-sm"
+              />
+            </div>
+
+            <button
+              type="submit"
+              disabled={isSubmitting}
+              className="mt-1 w-full flex items-center justify-center rounded-lg bg-primaryBorder px-5 py-3 font-bold text-white shadow-md hover:shadow-lg hover:brightness-110 active:scale-[0.99] disabled:opacity-70 transition"
+            >
+              {isSubmitting ? (
+                <l-pinwheel size="20" stroke="3.5" speed="0.9" color="white" />
+              ) : (
+                "Send message"
+              )}
+            </button>
+
+            {showMessage && submitStatus === "success" && (
+              <p className="rounded-lg bg-green-100 text-green-800 text-sm px-4 py-2">
+                Message sent successfully!
+              </p>
+            )}
+            {showMessage && submitStatus === "error" && (
+              <p className="rounded-lg bg-red-100 text-red-800 text-sm px-4 py-2">
+                Failed to send message. Please try again.
+              </p>
+            )}
+          </Form>
+        )}
+      </Formik>
     </div>
   );
 };
