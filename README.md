@@ -9,7 +9,7 @@
 ## SUMMARY
 
 ```
-AI Enthusiast & Full-Stack Developer passionate about building high-performance, user-friendly web applications and familiar
+Business Development & Operations Professional with a software engineering background, building high-performance, user-friendly web applications and familiar
 with DevOps practices. Strong problem-solving skills, proactive in tackling technical challenges, and
 committed to continuously
 learning modern web technologies
